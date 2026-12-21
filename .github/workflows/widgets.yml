@@ -20,12 +20,6 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      - name: 3D contribution graph
-        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
-
       - name: Contribution snake
         uses: Platane/snk/svg-only@v3.5.0
         with:
@@ -36,7 +30,6 @@ jobs:
 
       - name: Publish to the output branch
         run: |
-          mv profile-3d-contrib/*.svg dist/
           cd dist
           git init -q -b output
           git config user.name "github-actions[bot]"

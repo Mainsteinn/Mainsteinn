@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1626"/><stop offset=".55" stop-color="#132a47"/><stop offset="1" stop-color="#1f3a5f"/></linearGradient>
+<linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#6fa3ec" stop-opacity="0"/><stop offset=".5" stop-color="#6fa3ec" stop-opacity=".55"/><stop offset="1" stop-color="#6fa3ec" stop-opacity="0"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#6fa3ec" opacity=".18"/></pattern>
+</defs>
+<rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="280" rx="18" fill="url(#dots)"/>
+<path d="M0 210 C 200 170, 380 250, 600 205 S 1000 160, 1200 200" fill="none" stroke="url(#ln)" stroke-width="2"/>
+<path d="M0 232 C 240 200, 420 268, 640 228 S 1010 190, 1200 226" fill="none" stroke="url(#ln)" stroke-width="1.2" opacity=".6"/>
+<text x="600" y="122" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="64" font-weight="700" fill="#ffffff" letter-spacing="1">Mainstein</text>
+<text x="600" y="166" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="22" fill="#c6dbf7">Open-source apps that respect your privacy</text>
+<text x="600" y="198" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15" fill="#6fa3ec" letter-spacing="3">ANDROID  ·  WINDOWS  ·  WEB</text>
+</svg>
