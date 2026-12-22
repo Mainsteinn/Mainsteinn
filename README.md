@@ -1,6 +1,6 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Mainstein, independent software developer"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Mainstein, software developer"></picture>
 
-I build apps for Android, Windows and the web that keep your data on your device. My projects work offline where possible, ask for as few permissions as they can, and are released under the GPL so anyone can read, build and check the code.
+I build focused, well-crafted apps for Android, Windows and the web. I care about clean design, careful engineering and open source: my projects are released under the GPL, so anyone can read, build and improve the code.
 
 ### Featured
 
@@ -10,7 +10,7 @@ I build apps for Android, Windows and the web that keep your data on your device
 
 ### In development
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/building-dark.svg"><img src="assets/building-light.svg" width="100%" alt="Biblowl, Convorra and Trendrift"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/building-dark.svg"><img src="assets/building-light.svg" width="49%" alt="Biblowl, a calm reader for EPUB, PDF and comics"></picture>
 
 ### Tools I work with
 
